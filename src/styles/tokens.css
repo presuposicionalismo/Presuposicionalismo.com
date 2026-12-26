@@ -107,8 +107,7 @@
       --_font-body: "EB Garamond", "Iowan Old Style", Georgia, serif;
 
       --_radius: 0.125rem;
-      --_shadow-card:
-        0 1px 3px 0 rgb(42 33 23 / 0.12), 0 4px 10px -4px rgb(42 33 23 / 0.18);
+      --_shadow-card: 0 1px 3px 0 rgb(42 33 23 / 0.12), 0 4px 10px -4px rgb(42 33 23 / 0.18);
     }
   }
 
