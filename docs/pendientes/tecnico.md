@@ -1,12 +1,5 @@
 # Pendientes técnicos
 
-## `markdown.remarkRehype` (y `remarkPlugins`/`rehypePlugins`) deprecados en Astro
-
-- **Archivo:** `astro.config.mjs`
-- **Qué falta:** Astro 7 marca `markdown.remarkPlugins`, `markdown.rehypePlugins` y `markdown.remarkRehype` como deprecados (warning visible en cada build: _"Pass them to `unified({...})` from `@astrojs/markdown-remark` directly instead"_). Hoy se usan para fijar `footnoteLabel: "Notas"` y `footnoteBackLabel` de las notas al pie.
-- **Qué se necesita:** cuando Astro publique la API de reemplazo (`markdown.processor` + `unified()` manual) de forma estable, migrar la configuración. No es urgente — sigue funcionando, solo hay que revisarlo antes de una migración mayor de Astro.
-- **Detectado:** 2026-08-03
-
 ## `astro preview` no soporta el adapter de Vercel
 
 - **Archivo:** N/A (limitación de `@astrojs/vercel`)
